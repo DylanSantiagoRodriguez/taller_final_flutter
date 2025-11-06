@@ -120,7 +120,7 @@ class _TopMoviesPageState extends State<TopMoviesPage> {
             width: 70,
             height: 70,
             decoration: BoxDecoration(
-              color: isSelected ? Colors.black : Colors.white,
+              color: isSelected ? const Color(0xFFE53935) : Colors.white,
               borderRadius: BorderRadius.circular(18),
               boxShadow: [
                 BoxShadow(color: Colors.black.withOpacity(0.06), blurRadius: 10, offset: const Offset(0, 6)),
@@ -260,7 +260,13 @@ class _TopMoviesPageState extends State<TopMoviesPage> {
             _buildHeader(),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
-              child: Row(children: _buildDayChips()),
+              child: SizedBox(
+                height: 80,
+                child: SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(children: _buildDayChips()),
+                ),
+              ),
             ),
             const SizedBox(height: 12),
             _buildMovies(),

@@ -17,6 +17,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Top Movies',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
         scaffoldBackgroundColor: Colors.white,
         colorScheme: const ColorScheme.light(
@@ -28,7 +29,10 @@ class MyApp extends StatelessWidget {
         textTheme: const TextTheme(
           titleLarge: TextStyle(color: Colors.black),
           bodyMedium: TextStyle(color: Colors.black87),
+          titleMedium: TextStyle(color: Colors.black),
+          bodySmall: TextStyle(color: Colors.black87),
         ),
+        fontFamily: 'Morn',
       ),
       home: const TopMoviesPage(),
     );
