@@ -107,7 +107,7 @@ class _MovieDetailPageState extends State<MovieDetailPage> {
     final gapS = compact ? 6.0 : 8.0;
     final gapM = compact ? 10.0 : 12.0;
     return Positioned(
-      bottom: compact ? -18 : -20,
+      bottom: compact ? -40 : -50,
       left: 20,
       right: 20,
       child: Container(
@@ -296,7 +296,7 @@ class _MovieDetailPageState extends State<MovieDetailPage> {
                       _buildInfoCard(details),
                     ],
                   ),
-                  SizedBox(height: compact ? 16 : 20),
+                  SizedBox(height: compact ? 56 : 68),
                   Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 20),
                   child: Column(
